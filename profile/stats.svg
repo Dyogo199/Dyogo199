@@ -11,7 +11,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-
 <text x="24" y="53" class="muted" fill="#8B949E">GitHub REST API · public repository data</text>
 <circle cx="30" cy="88" r="4" fill="#00BFBF"/>
 <text x="42" y="92" class="label" fill="#C9D1D9">Repositories</text>
-<text x="42" y="115" class="value" fill="#00BFBF">14</text>
+<text x="42" y="115" class="value" fill="#00BFBF">15</text>
 <circle cx="266" cy="88" r="4" fill="#00BFBF"/>
 <text x="278" y="92" class="label" fill="#C9D1D9">Total Stars</text>
 <text x="278" y="115" class="value" fill="#00BFBF">1</text>
